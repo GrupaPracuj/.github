@@ -5,5 +5,5 @@ labels: ["NFR", "recommendation"]
 body:
   - type: textarea
     attributes:
-       description: # Dodaj label z nazwą **komponentu** w plateau do issue `entity:{entity-name}` 
+       description: "# Dodaj label z nazwą **komponentu** w plateau do issue `entity:{entity-name}`"
        label: Treść
