@@ -37,6 +37,9 @@ body:
       label: "Nazwa projektu w Sentry (jeśli jest wykorzystywany):"
   - type: textarea
     attributes:
+      label: "Link/Linki do komponentów w plateau, tam gdzie uzupełniona jest lista NFR"
+  - type: textarea
+    attributes:
       label: "Dodatkowe informacje:"
 
       
